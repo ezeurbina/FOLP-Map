@@ -119,6 +119,7 @@ export const GRUPOS = {
     shape: "square",
     size: 15,
   },
+
   Habilitadas: { color: COLORS.habilitadas[400] },
   Cursando: { color: COLORS.cursando[400] },
   "En Final": { color: COLORS.enfinal[400] },
